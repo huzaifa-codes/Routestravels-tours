@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover unforgettable journeys with World Routes Travels & Tours. Explore destinations, plan your next holiday and travel with confidence." />
+  <title>World Routes Travels & Tours | Explore More</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root{--blue:#159bd7;--blue-dark:#0876b5;--navy:#102d43;--ink:#193447;--muted:#687d8d;--pale:#f2f9fc;--line:#e4edf2;--white:#fff;--shadow:0 18px 50px rgba(17,58,83,.12)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{text-decoration:none;color:inherit}
+    button,input,textarea,select{font:inherit}
+    img{display:block;width:100%;object-fit:cover}
+    .container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:var(--navy);color:#dcebf3;font-size:12px;padding:9px 0}
+    .topbar-inner{display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .top-left,.top-right{display:flex;align-items:center;gap:22px}
+    .topbar i{color:#62c7f1;margin-right:7px}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(228,237,242,.8)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;min-width:220px}
+    .brand-mark{height:43px;width:43px;border-radius:13px;background:linear-gradient(145deg,#27b5e9,#0879b9);display:grid;place-items:center;color:white;font-size:19px;box-shadow:0 8px 18px rgba(21,155,215,.22)}
+    .brand-name{font:800 15px/1.15 Manrope,sans-serif;letter-spacing:-.4px;color:var(--navy)}
+    .brand-name span{display:block;font:600 9px/1.8 "DM Sans",sans-serif;letter-spacing:2.1px;color:var(--blue-dark);text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600;color:#496171}
+    .nav-links a{transition:.2s}
+    .nav-links a:hover{color:var(--blue-dark)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:7px;padding:13px 20px;background:var(--blue);color:#fff;font-weight:700;font-size:13px;cursor:pointer;transition:.25s;box-shadow:0 8px 20px rgba(21,155,215,.18)}
+    .btn:hover{background:var(--blue-dark);transform:translateY(-2px)}
+    .btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.65);box-shadow:none}
+    .btn-outline:hover{background:#fff;color:var(--navy)}
+    .menu-toggle{display:none;border:0;background:transparent;color:var(--navy);font-size:23px;cursor:pointer}
+    .hero{min-height:650px;position:relative;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(7,31,48,.78) 0%,rgba(7,31,48,.48) 48%,rgba(7,31,48,.08) 100%),url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=90") center/cover no-repeat}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,rgba(8,34,51,.22));pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:700px;padding:92px 0 130px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#bcecff;font-size:11px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;margin-bottom:22px}
+    .eyebrow:before{content:"";width:28px;height:2px;background:#55c9f5}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-1.3px}
+    .hero h1{font-size:clamp(42px,6vw,72px);line-height:1.08;font-weight:800;max-width:690px;margin-bottom:22px}
+    .hero h1 span{color:#74d6fb}
+    .hero p{font-size:16px;line-height:1.8;color:#e4f0f6;max-width:535px;margin-bottom:32px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-note{display:flex;align-items:center;gap:12px;margin-top:48px;color:#e6f2f7;font-size:12px}
+    .avatar-stack{display:flex;padding-left:7px}
+    .avatar-stack img{width:29px;height:29px;border-radius:50%;border:2px solid white;margin-left:-7px}
+    .hero-note strong{color:#fff}
+    .quick-strip{position:relative;z-index:3;margin-top:-55px}
+    .quick-card{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:23px 28px;display:grid;grid-template-columns:repeat(3,1fr) 1.1fr;align-items:center;gap:20px}
+    .quick-item{display:flex;align-items:center;gap:13px;border-right:1px solid var(--line)}
+    .quick-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:10px;background:#eaf7fd;color:var(--blue-dark);font-size:17px}
+    .quick-item small{display:block;color:#8294a0;font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:700}
+    .quick-item strong{font-size:13px;color:var(--navy)}
+    .quick-card .btn{justify-self:end;white-space:nowrap}
+    section{padding:100px 0}
+    .section-head{max-width:620px;margin-bottom:42px}
+    .section-kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--blue-dark);font-weight:800;margin-bottom:12px}
+    .section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.2;color:var(--navy);margin-bottom:14px}
+    .section-head p{color:var(--muted);font-size:14px;line-height:1.8}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:75px}
+    .about-visual{position:relative;padding:0 35px 35px 0}
+    .about-main{height:470px;border-radius:10px;object-position:center}
+    .about-small{position:absolute;width:205px;height:190px;object-position:center;border:8px solid white;border-radius:10px;right:0;bottom:0;box-shadow:var(--shadow)}
+    .experience-badge{position:absolute;left:-20px;top:35px;background:#fff;padding:17px 20px;border-radius:8px;box-shadow:var(--shadow);max-width:155px}
+    .experience-badge strong{font:800 25px Manrope;color:var(--blue-dark);display:block}
+    .experience-badge span{font-size:11px;color:var(--muted);line-height:1.4;display:block}
+    .about-copy .section-head{margin-bottom:22px}
+    .about-copy>p{color:var(--muted);font-size:14px;line-height:1.9;margin-bottom:25px}
+    .check-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:25px 0 30px}
+    .check-list span{font-size:13px;font-weight:600;color:#385264}
+    .check-list i{color:var(--blue);margin-right:8px}
+    .destinations{background:var(--pale)}
+    .section-row{display:flex;justify-content:space-between;align-items:end;gap:25px}
+    .section-row .section-head{margin-bottom:40px}
+    .text-link{font-size:13px;font-weight:700;color:var(--blue-dark);white-space:nowrap;margin-bottom:48px}
+    .text-link i{margin-left:8px;transition:.2s}
+    .text-link:hover i{transform:translateX(4px)}
+    .destination-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .destination{position:relative;height:340px;border-radius:9px;overflow:hidden;color:white;isolation:isolate}
+    .destination img{position:absolute;inset:0;height:100%;transition:transform .55s}
+    .destination:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,30,46,.83),rgba(7,30,46,.02) 72%);z-index:0}
+    .destination:hover img{transform:scale(1.07)}
+    .destination-info{position:absolute;z-index:1;left:23px;right:23px;bottom:22px;display:flex;justify-content:space-between;align-items:end}
+    .destination-info small{font-size:10px;text-transform:uppercase;letter-spacing:1.7px;color:#c4eaff}
+    .destination-info h3{font-size:23px;letter-spacing:-.5px;margin-top:3px}
+    .circle-arrow{height:39px;width:39px;border:1px solid rgba(255,255,255,.65);border-radius:50%;display:grid;place-items:center;transition:.2s}
+    .destination:hover .circle-arrow{background:#fff;color:var(--blue-dark)}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{padding:27px 25px;border:1px solid var(--line);border-radius:8px;transition:.25s;background:white}
+    .service:hover{border-color:#b6e3f5;box-shadow:0 14px 35px rgba(17,58,83,.07);transform:translateY(-4px)}
+    .service-icon{height:48px;width:48px;border-radius:10px;background:#eaf7fd;color:var(--blue-dark);display:grid;place-items:center;font-size:19px;margin-bottom:20px}
+    .service h3{font-size:17px;color:var(--navy);letter-spacing:-.4px;margin-bottom:9px}
+    .service p{font-size:12px;color:var(--muted);line-height:1.8}
+    .why{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+    .why:before{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(111,207,243,.15);border-radius:50%;right:-130px;top:-190px;box-shadow:0 0 0 55px rgba(111,207,243,.035),0 0 0 110px rgba(111,207,243,.025)}
+    .why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center;position:relative}
+    .why .section-kicker{color:#73d4fa}
+    .why h2{font-size:clamp(30px,4vw,43px);line-height:1.2;margin-bottom:17px}
+    .why-copy>p{color:#b9ccd7;font-size:14px;line-height:1.9;margin-bottom:27px}
+    .why-points{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .why-point{display:flex;gap:13px}
+    .why-point i{color:#62cdf5;font-size:19px;margin-top:4px}
+    .why-point strong{display:block;font-size:14px;margin-bottom:5px}
+    .why-point span{display:block;color:#a9bfcc;font-size:11px;line-height:1.7}
+    .why-photo{height:420px;border-radius:9px;position:relative;overflow:hidden}
+    .why-photo img{height:100%}
+    .why-photo:after{content:"";position:absolute;inset:0;border:1px solid rgba(255,255,255,.15);border-radius:9px}
+    .cta{padding:0 0 100px}
+    .cta-panel{min-height:330px;border-radius:12px;overflow:hidden;position:relative;display:flex;align-items:center;padding:55px 65px;color:#fff;background:linear-gradient(90deg,rgba(7,34,52,.82),rgba(7,34,52,.22)),url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1800&q=85") center/cover}
+    .cta-content{max-width:580px;position:relative;z-index:1}
+    .cta-content .section-kicker{color:#8cddfa}
+    .cta h2{font-size:clamp(30px,4vw,45px);line-height:1.15;margin-bottom:13px}
+    .cta p{font-size:13px;color:#e0edf4;margin-bottom:23px}
+    .contact{background:var(--pale)}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:start}
+    .contact-info .section-head{margin-bottom:25px}
+    .contact-method{display:flex;align-items:center;gap:14px;margin:20px 0}
+    .contact-method .service-icon{margin:0;width:44px;height:44px;flex-shrink:0}
+    .contact-method small{display:block;color:#8194a0;font-size:10px;text-transform:uppercase;letter-spacing:1px;font-weight:700}
+    .contact-method strong{font-size:13px;color:var(--navy)}
+    .contact-form{background:#fff;padding:34px;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 35px rgba(17,58,83,.05)}
+    .contact-form h3{font-size:22px;color:var(--navy);margin-bottom:6px}
+    .contact-form>p{font-size:12px;color:var(--muted);margin-bottom:23px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .field{display:flex;flex-direction:column;gap:7px}
+    .field.full{grid-column:1/-1}
+    .field label{font-size:11px;font-weight:700;color:#40596a}
+    .field input,.field select,.field textarea{width:100%;border:1px solid #dfe9ee;border-radius:6px;padding:12px 13px;font-size:12px;color:var(--ink);outline:none;background:#fff;transition:.2s}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}
+    .field textarea{min-height:105px;resize:vertical}
+    .contact-form button{margin-top:18px;width:100%}
+    footer{background:#0b2335;color:#c1d0d9;padding:55px 0 20px}
+    .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:45px;padding-bottom:40px}
+    footer .brand-name{color:#fff}
+    footer .brand-name span{color:#72d2f5}
+    .footer-about p{font-size:12px;color:#9eb2bf;line-height:1.9;max-width:270px;margin:18px 0}
+    .socials{display:flex;gap:9px}
+    .socials a{width:32px;height:32px;border:1px solid #365064;border-radius:50%;display:grid;place-items:center;font-size:12px;transition:.2s}
+    .socials a:hover{background:var(--blue);border-color:var(--blue);color:white}
+    .footer-col h4{font:700 13px Manrope;color:#fff;margin-bottom:17px}
+    .footer-col a{display:block;font-size:12px;color:#9eb2bf;margin:10px 0;transition:.2s}
+    .footer-col a:hover{color:#75d5f8}
+    .copyright{border-top:1px solid #284255;padding-top:18px;display:flex;justify-content:space-between;gap:15px;font-size:10px;color:#829aa9}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:900px){
+      .nav-links{gap:17px}.brand{min-width:auto}.nav>.btn{padding:11px 14px}
+      .quick-card{grid-template-columns:repeat(2,1fr)}.quick-item:nth-child(2){border-right:0}.quick-card .btn{justify-self:start}
+      .about-grid{gap:45px}.why-grid{gap:40px}.contact-grid{gap:35px}.footer-grid{gap:25px}
+    }
+    @media(max-width:700px){
+      .container{width:min(100% - 34px,560px)}
+      .topbar{display:none}.nav{height:70px}.menu-toggle{display:block}.nav>.btn{display:none}
+      .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:18px 25px 24px;border-bottom:1px solid var(--line);box-shadow:0 16px 24px rgba(17,58,83,.08);flex-direction:column;align-items:stretch;gap:0}
+      .nav-links.open{display:flex}.nav-links a{padding:12px 0;border-bottom:1px solid #eff3f5}
+      .hero{min-height:610px;background-position:58% center}.hero-content{padding:80px 0 125px}.hero h1{font-size:43px}.hero p{font-size:14px}
+      .quick-strip{margin-top:-65px}.quick-card{padding:20px;grid-template-columns:1fr 1fr;gap:17px}.quick-item{border:0}.quick-item strong{font-size:11px}.quick-icon{width:37px;height:37px}.quick-card .btn{grid-column:1/-1;width:100%}
+      section{padding:72px 0}.about-grid,.why-grid,.contact-grid{grid-template-columns:1fr;gap:38px}
+      .about-visual{padding-right:25px}.about-main{height:370px}.about-small{width:150px;height:145px}.experience-badge{left:-7px;top:20px}
+      .section-head{margin-bottom:30px}.section-row{display:block}.text-link{display:inline-block;margin:-15px 0 28px}
+      .destination-grid{grid-template-columns:1fr 1fr;gap:13px}.destination{height:255px}.destination-info{left:14px;right:14px;bottom:15px}.destination-info h3{font-size:18px}.circle-arrow{width:32px;height:32px}
+      .services-grid{grid-template-columns:1fr 1fr;gap:12px}.service{padding:20px 16px}.service h3{font-size:15px}
+      .why-photo{height:300px}.why-points{gap:20px}
+      .cta{padding-bottom:72px}.cta-panel{padding:38px 25px;min-height:310px;background-position:center}
+      .contact-form{padding:23px 18px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}.footer-about{grid-column:1/-1}
+      .copyright{flex-direction:column}
+    }
+    @media(max-width:390px){.hero h1{font-size:37px}.destination-grid,.services-grid{grid-template-columns:1fr}.destination{height:285px}.quick-card{grid-template-columns:1fr}.quick-item{border-bottom:1px solid var(--line);padding-bottom:12px}.quick-card .btn{grid-column:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="top-left"><span><i class="fa-regular fa-envelope"></i>Let's plan your next journey</span><span><i class="fa-solid fa-location-dot"></i>Travel beyond boundaries</span></div>
+      <div class="top-right"><span><i class="fa-regular fa-clock"></i>Personalized travel assistance</span></div>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="World Routes home">
+        <div class="brand-mark"><i class="fa-solid fa-earth-americas"></i></div>
+        <div class="brand-name">WORLD ROUTES<span>Travels & Tours</span></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About Us</a><a href="#destinations">Destinations</a><a href="#services">Services</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="#contact">Plan Your Trip <i class="fa-solid fa-arrow-right"></i></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Your journey begins here</div>
+          <h1>Explore the world.<br><span>Live the journey.</span></h1>
+          <p>Discover remarkable places, meaningful experiences and journeys made around you. Wherever you dream of going, let's make getting there unforgettable.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#destinations">Explore Destinations <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn btn-outline" href="#contact"><i class="fa-regular fa-paper-plane"></i> Plan Your Journey</a>
+          </div>
+          <div class="hero-note">
+            <div class="avatar-stack">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt="">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=80&q=80" alt="">
+            </div>
+            <span><strong>Travel made personal</strong><br>Thoughtful planning, from start to finish</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container quick-strip">
+      <div class="quick-card">
+        <div class="quick-item"><div class="quick-icon"><i class="fa-solid fa-earth-asia"></i></div><div><small>Discover</small><strong>Beautiful destinations</strong></div></div>
+        <div class="quick-item"><div class="quick-icon"><i class="fa-solid fa-route"></i></div><div><small>Experience</small><strong>Journeys made for you</strong></div></div>
+        <div class="quick-item"><div class="quick-icon"><i class="fa-solid fa-headset"></i></div><div><small>Travel with</small><strong>Personal assistance</strong></div></div>
+        <a class="btn" href="#contact">Start Planning <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img class="about-main" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Beautiful scenic travel landscape">
+          <img class="about-small" src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=500&q=85" alt="Travel planning with a map">
+          <div class="experience-badge"><strong>Explore</strong><span>More places. More moments. More memories.</span></div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="section-head">
+            <div class="section-kicker">A little about us</div>
+            <h2>Your journey is our inspiration.</h2>
+            <p>Travel should feel exciting from the very first idea. We're here to help you discover new places and make your travel plans with confidence.</p>
+          </div>
+          <p>At World Routes Travels & Tours, every journey is an opportunity to see something new. Whether you're planning a relaxing escape, a family holiday or an adventure abroad, let us help you shape a trip that feels right for you.</p>
+          <div class="check-list">
+            <span><i class="fa-solid fa-circle-check"></i>Personalized planning</span>
+            <span><i class="fa-solid fa-circle-check"></i>Flexible travel options</span>
+            <span><i class="fa-solid fa-circle-check"></i>Helpful guidance</span>
+            <span><i class="fa-solid fa-circle-check"></i>Memorable experiences</span>
+          </div>
+          <a class="btn" href="#contact">Let's Talk Travel <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations" id="destinations">
+      <div class="container">
+        <div class="section-row">
+          <div class="section-head">
+            <div class="section-kicker">Find your next escape</div>
+            <h2>Places that stay with you.</h2>
+            <p>From vibrant city breaks to peaceful landscapes, discover destinations waiting to become part of your story.</p>
+          </div>
+          <a class="text-link" href="#contact">Plan a destination <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="destination-grid">
+          <a class="destination reveal" href="#contact"><img src="https://images.unsplash.com/photo-1518684119-7f7b4b3f2a8f?auto=format&fit=crop&w=800&q=85" alt="Dubai skyline"><div class="destination-info"><div><small>Middle East</small><h3>Dubai</h3></div><span class="circle-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div></a>
+          <a class="destination reveal" href="#contact"><img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=800&q=85" alt="Istanbul, Turkey"><div class="destination-info"><div><small>Europe & Asia</small><h3>Turkey</h3></div><span class="circle-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div></a>
+          <a class="destination reveal" href="#contact"><img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=800&q=85" alt="Saudi Arabia architecture"><div class="destination-info"><div><small>Middle East</small><h3>Saudi Arabia</h3></div><span class="circle-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div></a>
+          <a class="destination reveal" href="#contact"><img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=800&q=85" alt="Azerbaijan city view"><div class="destination-info"><div><small>Caucasus</small><h3>Azerbaijan</h3></div><span class="circle-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div></a>
+          <a class="destination reveal" href="#contact"><img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=800&q=85" alt="Malaysia city skyline"><div class="destination-info"><div><small>Southeast Asia</small><h3>Malaysia</h3></div><span class="circle-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div></a>
+          <a class="destination reveal" href="#contact"><img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=800&q=85" alt="Pakistan mountain landscape"><div class="destination-info"><div><small>South Asia</small><h3>Pakistan</h3></div><span class="circle-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker">Travel, made easier</div>
+          <h2>Everything you need for the journey.</h2>
+          <p>Bring your travel ideas to life with helpful services and a little less planning stress.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service reveal"><div class="service-icon"><i class="fa-solid fa-plane-departure"></i></div><h3>Flight Booking</h3><p>Explore flight options for your next domestic or international journey.</p></article>
+          <article class="service reveal"><div class="service-icon"><i class="fa-solid fa-hotel"></i></div><h3>Hotel Reservations</h3><p>Find a comfortable stay that fits your destination and travel style.</p></article>
+          <article class="service reveal"><div class="service-icon"><i class="fa-solid fa-map-location-dot"></i></div><h3>Tour Packages</h3><p>Discover thoughtfully planned trips for different interests and budgets.</p></article>
+          <article class="service reveal"><div class="service-icon"><i class="fa-solid fa-people-group"></i></div><h3>Family & Group Tours</h3><p>Make shared memories with travel arrangements for your group.</p></article>
+          <article class="service reveal"><div class="service-icon"><i class="fa-solid fa-compass"></i></div><h3>Customized Tours</h3><p>Build an itinerary around the places and experiences you love.</p></article>
+          <article class="service reveal"><div class="service-icon"><i class="fa-solid fa-suitcase-rolling"></i></div><h3>Travel Assistance</h3><p>Get helpful guidance as you prepare for your upcoming trip.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="container why-grid">
+        <div class="why-copy reveal">
+          <div class="section-kicker">The difference is in the details</div>
+          <h2>Travel with confidence. Come back with stories.</h2>
+          <p>Great trips begin with good planning. We focus on understanding what matters to you and helping you make informed choices for your journey.</p>
+          <div class="why-points">
+            <div class="why-point"><i class="fa-solid fa-heart"></i><div><strong>Personal attention</strong><span>Your travel preferences come first.</span></div></div>
+            <div class="why-point"><i class="fa-solid fa-handshake"></i><div><strong>Helpful support</strong><span>Guidance when you need it.</span></div></div>
+            <div class="why-point"><i class="fa-solid fa-wallet"></i><div><strong>Options for you</strong><span>Explore choices that suit your plans.</span></div></div>
+            <div class="why-point"><i class="fa-solid fa-earth-americas"></i><div><strong>More to discover</strong><span>Find inspiration for your next trip.</span></div></div>
+          </div>
+        </div>
+        <div class="why-photo reveal"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=85" alt="Majestic mountains and a scenic travel destination"></div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-content">
+            <div class="section-kicker">Your next chapter awaits</div>
+            <h2>Ready for a change of scenery?</h2>
+            <p>Tell us where you want to go. We'll help you take the first step towards your next adventure.</p>
+            <a class="btn" href="#contact">Start Your Journey <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <div class="section-head">
+            <div class="section-kicker">Let's make it happen</div>
+            <h2>Let's plan something unforgettable.</h2>
+            <p>Have a destination in mind or just looking for inspiration? Send us a message and start planning your next journey.</p>
+          </div>
+          <div class="contact-method"><div class="service-icon"><i class="fa-regular fa-envelope"></i></div><div><small>Email</small><strong>Contact details to be added</strong></div></div>
+          <div class="contact-method"><div class="service-icon"><i class="fa-solid fa-phone"></i></div><div><small>Phone</small><strong>Contact details to be added</strong></div></div>
+          <div class="contact-method"><div class="service-icon"><i class="fa-brands fa-whatsapp"></i></div><div><small>WhatsApp</small><strong>Available for travel inquiries</strong></div></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <h3>Tell us about your trip</h3>
+          <p>Share a few details and we'll be ready to discuss your plans.</p>
+          <div class="form-grid">
+            <div class="field"><label for="name">Your Name</label><input id="name" name="name" placeholder="Enter your name" required></div>
+            <div class="field"><label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+            <div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" placeholder="Your contact number"></div>
+            <div class="field"><label for="destination">Interested Destination</label><select id="destination" name="destination"><option value="">Choose a destination</option><option>Dubai</option><option>Turkey</option><option>Saudi Arabia</option><option>Azerbaijan</option><option>Malaysia</option><option>Pakistan</option><option>Other</option></select></div>
+            <div class="field full"><label for="message">Your Message</label><textarea id="message" name="message" placeholder="Tell us a little about your travel plans..."></textarea></div>
+          </div>
+          <button class="btn" type="submit">Send Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#home"><div class="brand-mark"><i class="fa-solid fa-earth-americas"></i></div><div class="brand-name">WORLD ROUTES<span>Travels & Tours</span></div></a>
+          <p>Discover new places, meaningful experiences and journeys made around you. Your next adventure starts here.</p>
+          <div class="socials"><a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#contact" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About Us</a><a href="#destinations">Destinations</a><a href="#contact">Contact</a></div>
+        <div class="footer-col"><h4>Our Services</h4><a href="#services">Flight Booking</a><a href="#services">Hotel Reservations</a><a href="#services">Tour Packages</a><a href="#services">Customized Tours</a></div>
+        <div class="footer-col"><h4>Start Exploring</h4><a href="#destinations">International Travel</a><a href="#destinations">Domestic Tours</a><a href="#contact">Plan Your Trip</a><a href="#contact">Send an Inquiry</a></div>
+      </div>
+      <div class="copyright"><span>© <span id="year"></span> World Routes Travels & Tours. All rights reserved.</span><span>Travel further. Discover more.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      alert('Thank you for your inquiry! This is a website demo. Contact form integration can be connected when the website is finalized.');
+      event.target.reset();
+    });
+  </script>
+</body>
+</html>
